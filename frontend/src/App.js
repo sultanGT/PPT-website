@@ -23,7 +23,8 @@ import SearchPage from './pages/SearchPage';
 import { displayItemBrands, displayItemCategories, displayOurItems } from './actions/itemActions';
 import LoadingBox from './components/LoadingBox';
 import MessageBox from './components/MessageBox';
-import '@fortawesome/fontawesome-free/js/all.js';//selfcoded
+import '@fortawesome/fontawesome-free/css/all.min.css';
+import '@fortawesome/fontawesome-free/css/v4-shims.min.css';
 import img from './pptmenuicon.png';//selfcoded
 import { addShoppingItem, deleteShoppingItem } from './actions/shoppingActions';//selfcoded
 
